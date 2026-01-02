@@ -1,3 +1,3 @@
-# zett721.md
+# zett721
 
 nothing but still nothing
